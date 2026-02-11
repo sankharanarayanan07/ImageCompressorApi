@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My project\\Razor\\ImageCompresserApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|d:\\my project\\razor\\imagecompresserapi\\imagecompresserapi\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|solutionrelative:imagecompresserapi\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|d:\\my project\\razor\\imagecompresserapi\\imagecompresserapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|solutionrelative:imagecompresserapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|d:\\my project\\razor\\imagecompresserapi\\imagecompresserapi\\data\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|solutionrelative:imagecompresserapi\\data\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|d:\\my project\\razor\\imagecompresserapi\\imagecompresserapi\\data\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|solutionrelative:imagecompresserapi\\data\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|d:\\my project\\razor\\imagecompresserapi\\imagecompresserapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B827E35-E74E-4CD1-8F06-E6349DEA44A1}|ImageCompresserApi\\ImageCompresserApi.csproj|solutionrelative:imagecompresserapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Program.cs",
+              "RelativeDocumentMoniker": "ImageCompresserApi\\Program.cs",
+              "ToolTip": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Program.cs",
+              "RelativeToolTip": "ImageCompresserApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T14:18:12.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "ImageCompresserApi\\Controllers\\ImagesController.cs",
+              "ToolTip": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "ImageCompresserApi\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T14:18:00.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ImageRepository.cs",
+              "DocumentMoniker": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Data\\ImageRepository.cs",
+              "RelativeDocumentMoniker": "ImageCompresserApi\\Data\\ImageRepository.cs",
+              "ToolTip": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Data\\ImageRepository.cs",
+              "RelativeToolTip": "ImageCompresserApi\\Data\\ImageRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T14:16:35.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Data\\ImageService.cs",
+              "RelativeDocumentMoniker": "ImageCompresserApi\\Data\\ImageService.cs",
+              "ToolTip": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\Data\\ImageService.cs",
+              "RelativeToolTip": "ImageCompresserApi\\Data\\ImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T14:15:44.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ImageCompresserApi\\appsettings.json",
+              "ToolTip": "D:\\My project\\Razor\\ImageCompresserApi\\ImageCompresserApi\\appsettings.json",
+              "RelativeToolTip": "ImageCompresserApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-11T14:10:49.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
